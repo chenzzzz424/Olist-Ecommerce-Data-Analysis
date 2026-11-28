@@ -4,6 +4,16 @@
 
 通过数据清洗、数据库管理、SQL 业务分析和数据可视化，挖掘平台销售趋势、商品类别销售表现以及物流配送效率，为电商业务分析提供数据支持。
 
+## 数据来源
+
+本项目使用的数据来源于 Kaggle 公开数据集：
+
+数据集名称： Brazilian E-Commerce Public Dataset by Olist
+
+数据来源： Kaggle
+
+下载地址： https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
 ## 2. 项目分析目标
 
 - 分析电商平台整体销售情况及月度销售趋势。
