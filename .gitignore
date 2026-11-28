@@ -1,0 +1,20 @@
+# 环境配置，不能上传
+.env
+.env.*
+!.env.example
+# 虚拟环境
+venv/
+.venv/
+
+# PyCharm 配置
+.idea/
+
+# 原始数据文件
+data/raw/
+data/processed/
+
+
+# Python 缓存
+__pycache__/
+*.pyc
+#告诉git哪些文件不要上传到GitHub上，避免泄露
