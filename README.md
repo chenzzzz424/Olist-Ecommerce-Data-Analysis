@@ -115,7 +115,7 @@ Ecommerce_Analytics/
 
 详细分析过程、SQL 查询结果、图表解读及分析结论请查看：
 
-[Olist 电商数据分析完整报告](reports/Olist_Data_Analysis_Report.md)
+[查看完整项目报告](reports/Olist_Data_Analysis_Report.md)
 
 ## 9. 项目局限性
 
